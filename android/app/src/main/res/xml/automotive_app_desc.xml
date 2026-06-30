@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<automotiveApp>
+    <!-- media: surfaces NaviFile in Android Auto's media launcher (local
+         audio playback). template: the POI CarAppService file browser. -->
+    <uses name="media" />
+    <uses name="template" />
+</automotiveApp>
